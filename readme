@@ -1,1 +1,21 @@
+AstroKalki production website
+============================
 
+Live website: https://www.astrokalki.com
+
+Production deployment
+---------------------
+
+| Setting | Value |
+| --- | --- |
+| GitHub source | Pattern-Alchemist/Kalki-Mirror |
+| Production branch | main |
+| Vercel team | kaus-projects-831d3d88 |
+| Vercel project serving www.astrokalki.com | kalki-fix |
+
+Several Vercel projects have reported deployment statuses on the same commit. For a production release, open the [kalki-fix project](https://vercel.com/kaus-projects-831d3d88/kalki-fix), check the deployment's source commit, and verify that its domains include www.astrokalki.com. The repository name and its listed vercel.app homepage can point readers toward a different project.
+
+Traffic reporting
+-----------------
+
+Open [production Web Analytics](https://vercel.com/kaus-projects-831d3d88/kalki-fix/analytics). Select the reporting period and filter to www.astrokalki.com when multiple hosts appear. Record visitors, page views, top pages and referrers alongside the date range. The site loads the Vercel Analytics component from src/app/layout.tsx.
