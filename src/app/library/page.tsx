@@ -1,4 +1,3 @@
-import type { Metadata } from 'next';
 import Link from 'next/link';
 import { TANTRA_CATEGORIES } from '@/lib/data/tantra-categories';
 import { sadhanaLibrary, SADHANA_COUNT } from '@/lib/data/sadhana-library';
@@ -7,11 +6,6 @@ import { aghoriCourse } from '@/lib/data/aghori-tantra-course';
 import LibraryPageClient from './LibraryPageClient';
 import { CONTENT_TYPES, CONTENT_TYPE_LABELS, libraryTypePath } from '@/lib/seo/content-seo';
 import { AskTheArchiveCTA } from '@/components/ask/AskTheArchiveCTA';
-
-export const metadata: Metadata = {
-  title: 'The Sādhanā Library — 13 Categories of Practice',
-  description: `${SADHANA_COUNT} structured practice protocols across 13 categories of tantrik practice — Mantra, Yantra, Nyāsa, Pūjā, and beyond. Evidence-graded, lineage-traced.`,
-};
 
 // Pre-compute category lookup map so client doesn't need getCategoryById
 const categoryMap: Record<string, (typeof TANTRA_CATEGORIES)[number]> = {};

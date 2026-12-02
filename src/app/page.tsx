@@ -72,7 +72,8 @@ export default function HomePage() {
             </p>
           </div>
           <div className="hero-cta-row hero-actions-entrance flex flex-wrap items-center gap-4 mt-7 md:mt-9">
-            <Link href="/archive" className="gold-cta">Enter the Archive</Link>
+            <Link href="/consultations" className="gold-cta">Book a session with Kaustubh</Link>
+            <Link href="/archive" className="ghost-cta">Enter the Archive</Link>
             <Link href="/practice" className="ghost-cta">Begin the Practice</Link>
           </div>
         </div>
