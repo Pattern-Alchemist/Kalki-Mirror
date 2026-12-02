@@ -1,16 +1,17 @@
 import type { Metadata } from 'next';
 import { canonicalUrl, pageAlternates, SITE_URL } from '@/lib/utils/metadata';
 
+const title = 'Book a Personal Consultation with Kaustubh';
+const description = 'Explore one-to-one WhatsApp video sessions with Kaustubh. Compare session lengths and prices, and choose a consultation for birth-chart or recurring pattern guidance.';
+
 export const metadata: Metadata = {
+  title,
+  description,
   alternates: pageAlternates('/consultations'),
-  title: 'Consult the Archivist',
-  description:
-    'Book a private consultation with the Archivist. Birth-chart analysis, pattern decoding, siddhi pathway mapping, and tantrik guidance — in person or remote.',
   openGraph: {
     url: canonicalUrl('/consultations'),
-    title: 'Consult the Archivist | KALKI',
-    description:
-      'Book a private consultation with the Archivist. Birth-chart analysis, pattern decoding, siddhi pathway mapping, and tantrik guidance — in person or remote.',
+    title,
+    description,
     images: [
       {
         url: 'https://res.cloudinary.com/b9oo5abp/image/upload/f_jpg,q_auto:good,w_1200,h_630,c_fill/kalki-mirror/consult/contemplation-hero',

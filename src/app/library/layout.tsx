@@ -1,16 +1,17 @@
 import type { Metadata } from 'next';
 import { SITE_URL, canonicalUrl, pageAlternates } from '@/lib/utils/metadata';
 
+const title = 'Sadhana Library: Mantra, Meditation and Breathwork';
+const description = 'Explore mantra, meditation and breathwork practices by category. Each guide explains its traditional sources, practice steps and level of experience.';
+
 export const metadata: Metadata = {
-  title: 'The Sādhanā Library — Thirty Practice Protocols Across Thirteen Categories',
-  description:
-    'Structured practice protocols from living lineages — Mantra, Yantra, Nyāsa, Pūjā, Dhāraṇā, Prāṇāyāma, Dhyāna, Dhūni, Śmāśana, Bhasma, Japa, Kuṇḍalinī, Sevā. Evidence-graded. Step-by-step.',
+  title,
+  description,
   alternates: pageAlternates('/library'),
   openGraph: {
     url: canonicalUrl('/library'),
-    title: 'The Sādhanā Library | KALKI',
-    description:
-      'Structured practice protocols from living lineages — Mantra, Yantra, Nyāsa, Pūjā, Dhāraṇā, Prāṇāyāma, Dhyāna, Dhūni, Śmāśana, Bhasma, Japa, Kuṇḍalinī, Sevā. Evidence-graded. Step-by-step.',
+    title,
+    description,
     images: [
       {
         url: 'https://res.cloudinary.com/b9oo5abp/image/upload/f_jpg,q_auto:good,w_1200,h_630,c_fill/kalki-mirror/library/ashram-hero',

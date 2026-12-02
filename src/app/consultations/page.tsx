@@ -1,15 +1,9 @@
-import type { Metadata } from 'next';
 import { consultationServices } from '@/lib/data/consultations';
 import { allPatterns } from '@/lib/data/patterns';
 import { getPublicTestimonials } from '@/lib/data/testimonials';
 import { buildConsultationServiceJsonLd } from '@/lib/seo/service-schema';
 import dynamic from 'next/dynamic';
 import type { ConsultationsPageProps } from './ConsultationsPageClient';
-
-export const metadata: Metadata = {
-  title: 'Consultations — Consult the Archivist',
-  description: 'Book a consultation with Kaustubh — Tantric Technologist & Pattern Intelligence Architect. Mirror Method diagnostic, personalized sādhana prescriptions, and WhatsApp video sessions.',
-};
 
 // Extract only the fields the wizard needs (avoid sending 44KB of pattern data)
 const patternSummaries = allPatterns.map(p => ({
